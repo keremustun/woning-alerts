@@ -158,8 +158,9 @@
           "firstSeen": 1794937284333
         }
       },
-      "lastWarning": 1795846250437
+      "lastWarning": 1795846250437,
+      "failStreak": 1
     }
   },
-  "heartbeat": "2026-11-29"
+  "heartbeat": "2026-11-30"
 }
