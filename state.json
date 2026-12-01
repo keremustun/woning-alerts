@@ -22,10 +22,6 @@
           "title": "Schuilenburg 15",
           "firstSeen": 1794914752522
         },
-        "lier-1": {
-          "title": "Lier 1",
-          "firstSeen": 1794914752522
-        },
         "susannadijk-107": {
           "title": "Susannadijk 107",
           "firstSeen": 1794779068092
@@ -50,14 +46,6 @@
           "title": "Ankerkuilstraat 54",
           "firstSeen": 1795547154306
         },
-        "viskaarweg-109": {
-          "title": "Viskaarweg 109",
-          "firstSeen": 1795547154306
-        },
-        "stormshoek-23": {
-          "title": "Stormshoek 23",
-          "firstSeen": 1795547154306
-        },
         "briggemandreef-71": {
           "title": "Briggemandreef 71",
           "firstSeen": 1795633556409
@@ -73,6 +61,21 @@
         "borgesiusstraat-12": {
           "title": "Borgesiusstraat 12",
           "firstSeen": 1796065564607
+        },
+        "lier-1": {
+          "title": "Lier 1",
+          "firstSeen": 1794914752522,
+          "goneAt": 1796130355645
+        },
+        "viskaarweg-109": {
+          "title": "Viskaarweg 109",
+          "firstSeen": 1795547154306,
+          "goneAt": 1796130355645
+        },
+        "stormshoek-23": {
+          "title": "Stormshoek 23",
+          "firstSeen": 1795547154306,
+          "goneAt": 1796130355645
         },
         "laan-op-zuid-663": {
           "title": "Laan op Zuid 663",
