@@ -42,10 +42,6 @@
           "title": "Jan Evertsenplaats 155",
           "firstSeen": 1794779068092
         },
-        "ankerkuilstraat-54": {
-          "title": "Ankerkuilstraat 54",
-          "firstSeen": 1795547154306
-        },
         "briggemandreef-71": {
           "title": "Briggemandreef 71",
           "firstSeen": 1795633556409
@@ -61,6 +57,11 @@
         "borgesiusstraat-12": {
           "title": "Borgesiusstraat 12",
           "firstSeen": 1796065564607
+        },
+        "ankerkuilstraat-54": {
+          "title": "Ankerkuilstraat 54",
+          "firstSeen": 1795547154306,
+          "goneAt": 1796137553385
         },
         "lier-1": {
           "title": "Lier 1",
