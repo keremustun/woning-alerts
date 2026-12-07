@@ -18,14 +18,6 @@
           "title": "Susannadijk 71",
           "firstSeen": 1794779068092
         },
-        "schuilenburg-15": {
-          "title": "Schuilenburg 15",
-          "firstSeen": 1794914752522
-        },
-        "susannadijk-107": {
-          "title": "Susannadijk 107",
-          "firstSeen": 1794779068092
-        },
         "brasemstraat-54": {
           "title": "Brasemstraat 54",
           "firstSeen": 1794914752522
@@ -61,6 +53,16 @@
         "albert-camusplaats-221": {
           "title": "Albert Camusplaats 221",
           "firstSeen": 1796151955928
+        },
+        "schuilenburg-15": {
+          "title": "Schuilenburg 15",
+          "firstSeen": 1794914752522,
+          "goneAt": 1796641552460
+        },
+        "susannadijk-107": {
+          "title": "Susannadijk 107",
+          "firstSeen": 1794779068092,
+          "goneAt": 1796641552460
         },
         "ankerkuilstraat-54": {
           "title": "Ankerkuilstraat 54",
