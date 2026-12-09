@@ -38,10 +38,6 @@
           "title": "Briggemandreef 71",
           "firstSeen": 1795633556409
         },
-        "briggemandreef-238": {
-          "title": "Briggemandreef 238",
-          "firstSeen": 1795633556409
-        },
         "laan-op-zuid-797": {
           "title": "Laan op Zuid 797",
           "firstSeen": 1795806352317
@@ -61,6 +57,11 @@
         "oldegaarde-270-d": {
           "title": "Oldegaarde 270 D",
           "firstSeen": 1796670356178
+        },
+        "briggemandreef-238": {
+          "title": "Briggemandreef 238",
+          "firstSeen": 1795633556409,
+          "goneAt": 1796817951027
         },
         "schuilenburg-15": {
           "title": "Schuilenburg 15",
