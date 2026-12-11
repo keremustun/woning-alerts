@@ -26,14 +26,6 @@
           "title": "George Gershwinstraat 20",
           "firstSeen": 1794942352572
         },
-        "vrijenbansestraat-37": {
-          "title": "Vrijenbansestraat 37",
-          "firstSeen": 1795115155795
-        },
-        "jan-evertsenplaats-155": {
-          "title": "Jan Evertsenplaats 155",
-          "firstSeen": 1794779068092
-        },
         "briggemandreef-71": {
           "title": "Briggemandreef 71",
           "firstSeen": 1795633556409
@@ -57,6 +49,16 @@
         "2e-rosestraat-367": {
           "title": "2e Rosestraat 367",
           "firstSeen": 1796843151561
+        },
+        "vrijenbansestraat-37": {
+          "title": "Vrijenbansestraat 37",
+          "firstSeen": 1795115155795,
+          "goneAt": 1796976357683
+        },
+        "jan-evertsenplaats-155": {
+          "title": "Jan Evertsenplaats 155",
+          "firstSeen": 1794779068092,
+          "goneAt": 1796976357683
         },
         "peur-13": {
           "title": "Peur 13",
