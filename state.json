@@ -188,11 +188,13 @@
       "listings": {
         "ketelmeer-29/l197c16": {
           "title": "Ketelmeer 29",
-          "firstSeen": 1794941057994
+          "firstSeen": 1794941057994,
+          "goneAt": 1797264961042
         },
         "ketelmeer-30/l198c16": {
           "title": "Ketelmeer 30",
-          "firstSeen": 1794937284333
+          "firstSeen": 1794937284333,
+          "goneAt": 1797264961042
         }
       },
       "lastWarning": 1795846250437
