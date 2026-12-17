@@ -190,11 +190,6 @@
           "title": "Willebrordusstraat 111 B",
           "firstSeen": 1794942352572,
           "goneAt": 1794989156595
-        },
-        "tarbotstraat-56": {
-          "title": "Tarbotstraat 56",
-          "firstSeen": 1794779068092,
-          "goneAt": 1794931868994
         }
       }
     },
@@ -211,7 +206,8 @@
           "goneAt": 1797264961042
         }
       },
-      "lastWarning": 1795846250437
+      "lastWarning": 1795846250437,
+      "failStreak": 1
     }
   },
   "heartbeat": "2026-12-17"
