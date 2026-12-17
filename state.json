@@ -26,10 +26,6 @@
           "title": "Laan op Zuid 797",
           "firstSeen": 1795806352317
         },
-        "borgesiusstraat-12": {
-          "title": "Borgesiusstraat 12",
-          "firstSeen": 1796065564607
-        },
         "oldegaarde-270-d": {
           "title": "Oldegaarde 270 D",
           "firstSeen": 1796670356178
@@ -69,6 +65,11 @@
         "schakerlo-3-b": {
           "title": "Schakerlo 3 B",
           "firstSeen": 1797447953343
+        },
+        "borgesiusstraat-12": {
+          "title": "Borgesiusstraat 12",
+          "firstSeen": 1796065564607,
+          "goneAt": 1797512756140
         },
         "zwaardvisstraat-22": {
           "title": "Zwaardvisstraat 22",
