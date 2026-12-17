@@ -194,16 +194,6 @@
           "title": "Tarbotstraat 56",
           "firstSeen": 1794779068092,
           "goneAt": 1794931868994
-        },
-        "huigendijk-3": {
-          "title": "Huigendijk 3",
-          "firstSeen": 1794779068092,
-          "goneAt": 1794913552623
-        },
-        "burgemeester-brokxlaan-2064": {
-          "title": "Burgemeester Brokxlaan 2064",
-          "firstSeen": 1794779068092,
-          "goneAt": 1794913552623
         }
       }
     },
@@ -220,8 +210,7 @@
           "goneAt": 1797264961042
         }
       },
-      "lastWarning": 1795846250437,
-      "failStreak": 1
+      "lastWarning": 1795846250437
     }
   },
   "heartbeat": "2026-12-17"
