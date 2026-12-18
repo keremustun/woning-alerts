@@ -180,11 +180,6 @@
           "title": "Marlijnstraat 11",
           "firstSeen": 1794779068092,
           "goneAt": 1795079452789
-        },
-        "briggemandreef-59": {
-          "title": "Briggemandreef 59",
-          "firstSeen": 1794779068092,
-          "goneAt": 1795014353294
         }
       }
     },
@@ -201,7 +196,8 @@
           "goneAt": 1797264961042
         }
       },
-      "lastWarning": 1795846250437
+      "lastWarning": 1795846250437,
+      "failStreak": 1
     }
   },
   "heartbeat": "2026-12-18"
