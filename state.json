@@ -185,11 +185,6 @@
           "title": "Briggemandreef 59",
           "firstSeen": 1794779068092,
           "goneAt": 1795014353294
-        },
-        "willebrordusstraat-111-b": {
-          "title": "Willebrordusstraat 111 B",
-          "firstSeen": 1794942352572,
-          "goneAt": 1794989156595
         }
       }
     },
@@ -206,7 +201,8 @@
           "goneAt": 1797264961042
         }
       },
-      "lastWarning": 1795846250437
+      "lastWarning": 1795846250437,
+      "failStreak": 1
     }
   },
   "heartbeat": "2026-12-18"
