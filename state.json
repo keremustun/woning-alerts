@@ -46,10 +46,6 @@
           "title": "Grondherendijk 45 A",
           "firstSeen": 1797275152914
         },
-        "endeldijk-97": {
-          "title": "Endeldijk 97",
-          "firstSeen": 1797361555040
-        },
         "bierstraat-159": {
           "title": "Bierstraat 159",
           "firstSeen": 1797361555040
@@ -65,6 +61,11 @@
         "schakerlo-3-b": {
           "title": "Schakerlo 3 B",
           "firstSeen": 1797447953343
+        },
+        "endeldijk-97": {
+          "title": "Endeldijk 97",
+          "firstSeen": 1797361555040,
+          "goneAt": 1797851156122
         },
         "borgesiusstraat-12": {
           "title": "Borgesiusstraat 12",
