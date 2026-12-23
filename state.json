@@ -171,11 +171,6 @@
           "title": "Albert Rousselsingel 12",
           "firstSeen": 1794779068092,
           "goneAt": 1795518353555
-        },
-        "laan-op-zuid-865": {
-          "title": "Laan op Zuid 865",
-          "firstSeen": 1794779068092,
-          "goneAt": 1795435554906
         }
       }
     },
@@ -192,8 +187,7 @@
           "goneAt": 1797264961042
         }
       },
-      "lastWarning": 1795846250437,
-      "failStreak": 1
+      "lastWarning": 1795846250437
     }
   },
   "heartbeat": "2026-12-23"
