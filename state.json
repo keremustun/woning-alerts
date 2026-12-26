@@ -150,16 +150,6 @@
           "title": "Willebrordusstraat 95 D",
           "firstSeen": 1794860578240,
           "goneAt": 1795701953065
-        },
-        "maldenburg-26": {
-          "title": "Maldenburg 26",
-          "firstSeen": 1794941057994,
-          "goneAt": 1795680353305
-        },
-        "burgemeester-brokxlaan-1746": {
-          "title": "Burgemeester Brokxlaan 1746",
-          "firstSeen": 1794779068092,
-          "goneAt": 1795680353305
         }
       }
     },
@@ -176,8 +166,7 @@
           "goneAt": 1797264961042
         }
       },
-      "lastWarning": 1795846250437,
-      "failStreak": 1
+      "lastWarning": 1795846250437
     }
   },
   "heartbeat": "2026-12-26"
