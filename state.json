@@ -145,11 +145,6 @@
           "title": "Laan op Zuid 663",
           "firstSeen": 1794779068092,
           "goneAt": 1795784755686
-        },
-        "willebrordusstraat-95-d": {
-          "title": "Willebrordusstraat 95 D",
-          "firstSeen": 1794860578240,
-          "goneAt": 1795701953065
         }
       }
     },
@@ -166,7 +161,8 @@
           "goneAt": 1797264961042
         }
       },
-      "lastWarning": 1795846250437
+      "lastWarning": 1795846250437,
+      "failStreak": 1
     }
   },
   "heartbeat": "2026-12-26"
