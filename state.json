@@ -144,11 +144,6 @@
           "title": "Stormshoek 23",
           "firstSeen": 1795547154306,
           "goneAt": 1796130355645
-        },
-        "laan-op-zuid-663": {
-          "title": "Laan op Zuid 663",
-          "firstSeen": 1794779068092,
-          "goneAt": 1795784755686
         }
       }
     },
@@ -166,7 +161,7 @@
         }
       },
       "lastWarning": 1795846250437,
-      "failStreak": 1
+      "failStreak": 2
     }
   },
   "heartbeat": "2026-12-27"
