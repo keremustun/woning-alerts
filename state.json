@@ -22,10 +22,6 @@
           "title": "Briggemandreef 71",
           "firstSeen": 1795633556409
         },
-        "laan-op-zuid-797": {
-          "title": "Laan op Zuid 797",
-          "firstSeen": 1795806352317
-        },
         "oldegaarde-270-d": {
           "title": "Oldegaarde 270 D",
           "firstSeen": 1796670356178
@@ -69,6 +65,11 @@
         "marrewijklaan-27": {
           "title": "Marrewijklaan 27",
           "firstSeen": 1798311965123
+        },
+        "laan-op-zuid-797": {
+          "title": "Laan op Zuid 797",
+          "firstSeen": 1795806352317,
+          "goneAt": 1798463159669
         },
         "endeldijk-97": {
           "title": "Endeldijk 97",
