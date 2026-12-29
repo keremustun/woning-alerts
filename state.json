@@ -18,10 +18,6 @@
           "title": "George Gershwinstraat 20",
           "firstSeen": 1794942352572
         },
-        "briggemandreef-71": {
-          "title": "Briggemandreef 71",
-          "firstSeen": 1795633556409
-        },
         "oldegaarde-270-d": {
           "title": "Oldegaarde 270 D",
           "firstSeen": 1796670356178
@@ -69,6 +65,11 @@
         "jan-evertsenplaats-69": {
           "title": "Jan Evertsenplaats 69",
           "firstSeen": 1798484763950
+        },
+        "briggemandreef-71": {
+          "title": "Briggemandreef 71",
+          "firstSeen": 1795633556409,
+          "goneAt": 1798545963091
         },
         "laan-op-zuid-797": {
           "title": "Laan op Zuid 797",
