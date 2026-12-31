@@ -151,21 +151,6 @@
           "title": "Ankerkuilstraat 54",
           "firstSeen": 1795547154306,
           "goneAt": 1796137553385
-        },
-        "lier-1": {
-          "title": "Lier 1",
-          "firstSeen": 1794914752522,
-          "goneAt": 1796130355645
-        },
-        "viskaarweg-109": {
-          "title": "Viskaarweg 109",
-          "firstSeen": 1795547154306,
-          "goneAt": 1796130355645
-        },
-        "stormshoek-23": {
-          "title": "Stormshoek 23",
-          "firstSeen": 1795547154306,
-          "goneAt": 1796130355645
         }
       }
     },
@@ -182,7 +167,8 @@
           "goneAt": 1797264961042
         }
       },
-      "lastWarning": 1795846250437
+      "lastWarning": 1795846250437,
+      "failStreak": 1
     }
   },
   "heartbeat": "2026-12-31"
